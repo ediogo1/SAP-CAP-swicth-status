@@ -19,6 +19,20 @@ File or Folder | Purpose
 - (in VS Code simply choose _**Terminal** > Run Task > cds watch_)
 - Start adding content, for example, a [db/schema.cds](db/schema.cds).
 
+- ## ⚙️ Requirements
+
+- **Node.js 18+**
+- **@sap/cds** version: `^9.x`  
+  Check your installed version:
+
+- ## ⚙️ Deploy
+
+- cds deploy --to sqlite:db.sqlite
+- POST to http://localhost:4004/odata/v4/switch/Switches
+- POST to http://localhost:4004/odata/v4/orders/Orders
+
+
+
 
 ## Learn More
 
