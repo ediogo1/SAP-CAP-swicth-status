@@ -1,0 +1,1 @@
+using SwitchService as service from '../../srv/switch-service';
