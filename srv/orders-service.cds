@@ -12,7 +12,8 @@ service OrderService {
     };
 
   annotate Orders with @flow.status: status actions {
-    approve @from: #New @to: #Approved;
+   //It's possible to have multiple from states
+    approve @from: [#New, #Rejected] @to: #Approved;
     reject  @from: #New @to: #Rejected;
     cancel  @from: #Approved @to: #Rejected;
     reset   @from: #Rejected @to: #New;
